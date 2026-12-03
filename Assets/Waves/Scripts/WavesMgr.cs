@@ -2,15 +2,16 @@ using UnityEngine;
 
 public class WavesMgr : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public GlobalsMgr g;
+
     void Start()
     {
-        
+        g.gridMgr.Init();
+        g.sourcesMgr.Init();
     }
 
-    // Update is called once per frame
     void Update()
     {
-        
+        g.toolsMgr.ProcessWaves();
     }
 }
